@@ -11,7 +11,7 @@ import {
   Clock,
   CheckCircle2,
 } from 'lucide-react'
-import { cn, formatDate } from '@/lib/utils'
+import { cn } from '@/lib/utils'
 import { requirements, type Requirement, type Priority } from '@/data/mockData'
 
 const priorityConfig: Record<Priority, { label: string; icon: React.ElementType; cls: string; rowCls: string }> = {

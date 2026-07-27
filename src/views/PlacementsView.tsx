@@ -10,7 +10,7 @@ import {
   Briefcase,
 } from 'lucide-react'
 import { cn, formatDate } from '@/lib/utils'
-import { placements, type Placement, type PlacementStatus } from '@/data/mockData'
+import { placements, type PlacementStatus } from '@/data/mockData'
 
 const statusConfig: Record<PlacementStatus, { label: string; cls: string; icon: React.ElementType }> = {
   confirmed: { label: 'Confirmed', cls: 'badge-active', icon: CheckCircle2 },

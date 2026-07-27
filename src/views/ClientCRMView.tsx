@@ -2,11 +2,9 @@ import { useState } from 'react'
 import {
   Search,
   Filter,
-  Star,
   ExternalLink,
   Phone,
   Mail,
-  ChevronRight,
   Building2,
   Briefcase,
   TrendingUp,

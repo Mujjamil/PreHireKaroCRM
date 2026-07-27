@@ -4,7 +4,6 @@ import {
   Mail,
   MessageSquare,
   GitBranch,
-  Clock,
   Play,
   Pause,
   Plus,

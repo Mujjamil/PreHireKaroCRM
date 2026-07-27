@@ -69,7 +69,6 @@ export default function RevenueAnalyticsView() {
   const currentMonthRev = revenueData[revenueData.length - 1].revenue
   const lastMonthRev = revenueData[revenueData.length - 2].revenue
   const growth = ((currentMonthRev - lastMonthRev) / lastMonthRev * 100).toFixed(1)
-  const isPositive = currentMonthRev >= lastMonthRev
   const totalRevenue = revenueData.reduce((a, d) => a + d.revenue, 0)
 
   const kpis = [
@@ -85,7 +84,7 @@ export default function RevenueAnalyticsView() {
       label: 'YTD Revenue',
       value: `₹${totalRevenue.toFixed(1)}L`,
       change: 24,
-      sparkline: revenueData.map((d, i) => revenueData.slice(0, i + 1).reduce((a, b) => a + b.revenue, 0)),
+      sparkline: revenueData.map((_d, i) => revenueData.slice(0, i + 1).reduce((a, b) => a + b.revenue, 0)),
       icon: TrendingUp,
       color: '#059669',
     },
